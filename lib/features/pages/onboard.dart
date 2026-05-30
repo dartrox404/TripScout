@@ -85,7 +85,7 @@ class Onboard extends StatelessWidget {
                             child: Text(
                               'Sign in',
                               style: context.text.bodyMedium?.copyWith(
-                                fontFamily: 'raleway',
+                                fontFamily: 'poppins',
                               ),
                             ),
                           ),
@@ -104,7 +104,7 @@ class Onboard extends StatelessWidget {
                             Text(
                               "login",
                               style: context.text.bodyMedium?.copyWith(
-                                fontFamily: 'raleway',
+                                fontFamily: 'poppins',
                                 color: context.color.secondary,
                               ),
                             ),

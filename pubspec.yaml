@@ -89,3 +89,7 @@ flutter:
         fonts:
           - asset: assets/fonts/Cinzel-Regular.otf
   
+      - family: poppins
+        fonts:
+          - asset: assets/fonts/Poppins-Regular.ttf
+  
